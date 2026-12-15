@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-13",
-  "actualizado": "2026-12-13T22:27:48.566240-03:00",
+  "fecha": "2026-12-15",
+  "actualizado": "2026-12-15T04:11:03.032186-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
@@ -8,9 +8,73 @@
     "Ambos marcan"
   ],
   "partidos": [],
-  "cartelera": [],
-  "recibidos": 0,
-  "analizados": 0,
+  "cartelera": [
+    {
+      "id": "espn:401878520",
+      "hora": "16:45",
+      "liga": "Championship",
+      "pais": "Scotland",
+      "local": "Dunfermline Athletic",
+      "visitante": "Greenock Morton",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901992",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Chippa United",
+      "visitante": "AmaZulu",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901988",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Durban City",
+      "visitante": "Marumo Gallants",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901987",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Kaizer Chiefs",
+      "visitante": "TS Galaxy FC",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901991",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Kruger United",
+      "visitante": "Siwelele",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901990",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Mamelodi Sundowns",
+      "visitante": "Sekhukhune United FC",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901989",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Stellenbosch",
+      "visitante": "Milford FC",
+      "fuente": "ESPN"
+    }
+  ],
+  "recibidos": 7,
+  "analizados": 7,
   "seleccionados": 0,
-  "advertencia": "Análisis automático calculado con datos públicos disponibles de ESPN/OpenFootball. Las probabilidades son estimaciones estadísticas, no garantías. No se inventan cuotas: si no hay una fuente verificable, no se muestran. No se encontraron partidos en las ligas cubiertas; esto no significa que no haya fútbol hoy. Incidencias de fuentes: Fuentes automáticas: 'list' object has no attribute 'get'"
+  "advertencia": "Análisis automático calculado con datos públicos disponibles de ESPN/OpenFootball. Las probabilidades son estimaciones estadísticas, no garantías. No se inventan cuotas: si no hay una fuente verificable, no se muestran. Incidencias de fuentes: OpenFootball League One: HTTPError; OpenFootball League Two: HTTPError; OpenFootball 2. Bundesliga: HTTPError; OpenFootball 3. Liga: HTTPError; OpenFootball Segunda División: HTTPError"
 }
