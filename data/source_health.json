@@ -1,9 +1,9 @@
 {
-  "consultado": "2026-12-15T04:11:03.032186-03:00",
+  "consultado": "2026-12-16T01:36:06.988323-03:00",
   "fuente": "ESPN + OpenFootball",
-  "recibidos": 7,
-  "analizados": 7,
-  "seleccionados": 0,
+  "recibidos": 4,
+  "analizados": 4,
+  "seleccionados": 2,
   "estado": "ok",
   "errores": [
     "OpenFootball League One: HTTPError",
