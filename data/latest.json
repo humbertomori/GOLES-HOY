@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16T01:36:06.988323-03:00",
+  "actualizado": "2026-12-16T16:43:19.271659-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
@@ -43,39 +43,12 @@
   ],
   "cartelera": [
     {
-      "id": "espn:401896749",
-      "hora": "14:00",
-      "liga": "Super League",
-      "pais": "Greece",
-      "local": "Atromitos",
-      "visitante": "AEK Athens",
-      "fuente": "ESPN"
-    },
-    {
       "id": "espn:401940757",
       "hora": "21:30",
       "liga": "Primera A",
       "pais": "Colombia",
       "local": "Atlético Bucaramanga",
       "visitante": "Independiente Santa Fe",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401901986",
-      "hora": "10:30",
-      "liga": "Premiership",
-      "pais": "South Africa",
-      "local": "Richards Bay FC",
-      "visitante": "Orlando Pirates",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401901985",
-      "hora": "13:00",
-      "liga": "Premiership",
-      "pais": "South Africa",
-      "local": "Polokwane City FC",
-      "visitante": "Golden Arrows",
       "fuente": "ESPN"
     }
   ],
