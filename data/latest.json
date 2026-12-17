@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16T16:43:19.271659-03:00",
+  "actualizado": "2026-12-16T22:12:31.461634-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
@@ -41,17 +41,7 @@
       "resultado": null
     }
   ],
-  "cartelera": [
-    {
-      "id": "espn:401940757",
-      "hora": "21:30",
-      "liga": "Primera A",
-      "pais": "Colombia",
-      "local": "Atlético Bucaramanga",
-      "visitante": "Independiente Santa Fe",
-      "fuente": "ESPN"
-    }
-  ],
+  "cartelera": [],
   "recibidos": 4,
   "analizados": 4,
   "seleccionados": 2,
