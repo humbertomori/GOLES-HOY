@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "actualizado": "2026-12-21T16:36:40.555848-03:00",
+  "actualizado": "2026-12-21T22:55:32.275766-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
@@ -73,35 +73,7 @@
       "resultado": null
     }
   ],
-  "cartelera": [
-    {
-      "id": "espn:401879202",
-      "hora": "17:00",
-      "liga": "Premier League",
-      "pais": "England",
-      "local": "Chelsea",
-      "visitante": "Aston Villa",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401882765",
-      "hora": "17:00",
-      "liga": "LaLiga",
-      "pais": "Spain",
-      "local": "Athletic Club",
-      "visitante": "Real Betis",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401885362",
-      "hora": "17:45",
-      "liga": "Primeira Liga",
-      "pais": "Portugal",
-      "local": "FC Famalicao",
-      "visitante": "FC Porto",
-      "fuente": "ESPN"
-    }
-  ],
+  "cartelera": [],
   "recibidos": 6,
   "analizados": 6,
   "seleccionados": 4,
