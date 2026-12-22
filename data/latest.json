@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-21",
-  "actualizado": "2026-12-21T22:55:32.275766-03:00",
+  "fecha": "2026-12-22",
+  "actualizado": "2026-12-22T14:18:12.702078-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
@@ -9,73 +9,53 @@
   ],
   "partidos": [
     {
-      "id": "espn:401885362",
-      "hora": "2026-12-21T20:45Z",
+      "id": "espn:401885363",
+      "hora": "2026-12-22T18:45Z",
       "liga": "Primeira Liga",
       "pais": "Portugal",
-      "local": "FC Famalicao",
-      "visitante": "FC Porto",
-      "prob_mas_2_5": 74.7,
-      "prob_btts": 50.0,
-      "muestra": 16,
-      "fuente": "ESPN",
-      "mercado": "Más de 2.5",
-      "probabilidad": 74.7,
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": "espn:401879202",
-      "hora": "2026-12-21T20:00Z",
-      "liga": "Premier League",
-      "pais": "England",
-      "local": "Chelsea",
-      "visitante": "Aston Villa",
-      "prob_mas_2_5": 69.9,
-      "prob_btts": 62.5,
-      "muestra": 16,
-      "fuente": "ESPN",
-      "mercado": "Más de 2.5",
-      "probabilidad": 69.9,
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": "espn:401885360",
-      "hora": "2026-12-21T18:45Z",
-      "liga": "Primeira Liga",
-      "pais": "Portugal",
-      "local": "Rio Ave",
-      "visitante": "Benfica",
-      "prob_mas_2_5": 64.4,
-      "prob_btts": 50.0,
-      "muestra": 16,
-      "fuente": "ESPN",
-      "mercado": "Más de 2.5",
-      "probabilidad": 64.4,
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": "espn:401882765",
-      "hora": "2026-12-21T20:00Z",
-      "liga": "LaLiga",
-      "pais": "Spain",
-      "local": "Athletic Club",
-      "visitante": "Real Betis",
-      "prob_mas_2_5": 53.6,
-      "prob_btts": 62.5,
+      "local": "Braga",
+      "visitante": "Académico de Viseu",
+      "prob_mas_2_5": 58.4,
+      "prob_btts": 68.8,
       "muestra": 16,
       "fuente": "ESPN",
       "mercado": "Ambos marcan",
-      "probabilidad": 62.5,
+      "probabilidad": 68.8,
       "estado": "pendiente",
       "resultado": null
     }
   ],
-  "cartelera": [],
-  "recibidos": 6,
-  "analizados": 6,
-  "seleccionados": 4,
+  "cartelera": [
+    {
+      "id": "espn:401885363",
+      "hora": "15:45",
+      "liga": "Primeira Liga",
+      "pais": "Portugal",
+      "local": "Braga",
+      "visitante": "Académico de Viseu",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401885358",
+      "hora": "17:45",
+      "liga": "Primeira Liga",
+      "pais": "Portugal",
+      "local": "Sporting CP",
+      "visitante": "Estoril",
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn:401901980",
+      "hora": "14:30",
+      "liga": "Premiership",
+      "pais": "South Africa",
+      "local": "Orlando Pirates",
+      "visitante": "Polokwane City FC",
+      "fuente": "ESPN"
+    }
+  ],
+  "recibidos": 3,
+  "analizados": 3,
+  "seleccionados": 1,
   "advertencia": "Análisis automático calculado con datos públicos disponibles de ESPN/OpenFootball. Las probabilidades son estimaciones estadísticas, no garantías. No se inventan cuotas: si no hay una fuente verificable, no se muestran. Incidencias de fuentes: OpenFootball League One: HTTPError; OpenFootball League Two: HTTPError; OpenFootball 2. Bundesliga: HTTPError; OpenFootball 3. Liga: HTTPError; OpenFootball Segunda División: HTTPError"
 }
