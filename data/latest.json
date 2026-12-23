@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-23",
-  "actualizado": "2026-12-23T13:56:15.299543-03:00",
+  "actualizado": "2026-12-23T20:54:31.392731-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
@@ -25,44 +25,7 @@
       "resultado": null
     }
   ],
-  "cartelera": [
-    {
-      "id": "espn:401878501",
-      "hora": "16:30",
-      "liga": "Championship",
-      "pais": "Scotland",
-      "local": "Arbroath",
-      "visitante": "Inverness Caledonian Thistle",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401878500",
-      "hora": "16:45",
-      "liga": "Championship",
-      "pais": "Scotland",
-      "local": "Ayr United",
-      "visitante": "Greenock Morton",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401896717",
-      "hora": "15:00",
-      "liga": "Super League",
-      "pais": "Greece",
-      "local": "Olympiacos",
-      "visitante": "AEK Athens",
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn:401901977",
-      "hora": "14:30",
-      "liga": "Premiership",
-      "pais": "South Africa",
-      "local": "Durban City",
-      "visitante": "Chippa United",
-      "fuente": "ESPN"
-    }
-  ],
+  "cartelera": [],
   "recibidos": 4,
   "analizados": 4,
   "seleccionados": 1,
