@@ -1,11 +1,17 @@
 {
-  "consultado": "2026-12-27T20:22:47.595307-03:00",
+  "consultado": "2026-12-28T17:27:16.376993-03:00",
   "fuente": "ESPN + OpenFootball",
-  "recibidos": 0,
-  "analizados": 0,
-  "seleccionados": 0,
-  "estado": "error",
+  "recibidos": 3,
+  "analizados": 3,
+  "seleccionados": 1,
+  "estado": "ok",
   "errores": [
-    "Fuentes automáticas: 'list' object has no attribute 'get'"
+    "OpenFootball League One: HTTPError",
+    "OpenFootball League Two: HTTPError",
+    "OpenFootball 2. Bundesliga: HTTPError",
+    "OpenFootball 3. Liga: HTTPError",
+    "OpenFootball Segunda División: HTTPError",
+    "OpenFootball Serie B: HTTPError",
+    "OpenFootball Ligue 2: HTTPError"
   ]
 }
