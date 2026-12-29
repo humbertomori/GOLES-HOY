@@ -1,43 +1,16 @@
 {
-  "fecha": "2026-12-28",
-  "actualizado": "2026-12-28T17:27:16.376993-03:00",
+  "fecha": "2026-12-29",
+  "actualizado": "2026-12-29T14:37:35.388553-03:00",
   "zona": "America/Asuncion",
   "fuente": "ESPN + OpenFootball (respaldo)",
   "mercados": [
     "Más de 2.5 goles",
     "Ambos marcan"
   ],
-  "partidos": [
-    {
-      "id": "espn:401885354",
-      "hora": "2026-12-28T18:00Z",
-      "liga": "Primeira Liga",
-      "pais": "Portugal",
-      "local": "Maritimo",
-      "visitante": "Braga",
-      "prob_mas_2_5": 61.6,
-      "prob_btts": 68.8,
-      "muestra": 16,
-      "fuente": "ESPN",
-      "mercado": "Ambos marcan",
-      "probabilidad": 68.8,
-      "estado": "pendiente",
-      "resultado": null
-    }
-  ],
-  "cartelera": [
-    {
-      "id": "espn:401885352",
-      "hora": "17:45",
-      "liga": "Primeira Liga",
-      "pais": "Portugal",
-      "local": "FC Porto",
-      "visitante": "C.D. Nacional",
-      "fuente": "ESPN"
-    }
-  ],
-  "recibidos": 3,
-  "analizados": 3,
-  "seleccionados": 1,
-  "advertencia": "Análisis automático calculado con datos públicos disponibles de ESPN/OpenFootball. Las probabilidades son estimaciones estadísticas, no garantías. No se inventan cuotas: si no hay una fuente verificable, no se muestran. Incidencias de fuentes: OpenFootball League One: HTTPError; OpenFootball League Two: HTTPError; OpenFootball 2. Bundesliga: HTTPError; OpenFootball 3. Liga: HTTPError; OpenFootball Segunda División: HTTPError"
+  "partidos": [],
+  "cartelera": [],
+  "recibidos": 0,
+  "analizados": 0,
+  "seleccionados": 0,
+  "advertencia": "Análisis automático calculado con datos públicos disponibles de ESPN/OpenFootball. Las probabilidades son estimaciones estadísticas, no garantías. No se inventan cuotas: si no hay una fuente verificable, no se muestran. No se encontraron partidos en las ligas cubiertas; esto no significa que no haya fútbol hoy. Incidencias de fuentes: Fuentes automáticas: 'list' object has no attribute 'get'"
 }
